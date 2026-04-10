@@ -1,0 +1,21 @@
+experiment_id,name,status,description,goal,created_at
+1,MNIST baseline comparison,completed,Baseline comparison of compact image classifiers on handwritten digit recognition.,Measure the effect of architecture choice on MNIST accuracy and training stability.,2026-01-05 09:00:00
+2,CIFAR-10 augmentation sweep,completed,Study of augmentation policies for medium-size image classification models.,Evaluate whether stronger augmentation improves generalization on CIFAR-10.,2026-01-08 10:30:00
+3,ImageNet fine-tuning,running,Fine-tuning a pretrained convolutional backbone on ImageNet-1K.,Reach higher top-1 accuracy while keeping training cost acceptable.,2026-01-12 11:15:00
+4,IMDB sentiment analysis,planned,Binary sentiment classification for long-form movie reviews.,Compare transformer baselines for text sentiment classification.,2026-01-14 14:00:00
+5,AG News topic classification,completed,News article topic classification across four categories.,Benchmark transformer encoders on short news texts.,2026-01-18 09:45:00
+6,House price regression benchmark,failed,Comparison of linear and gradient boosting methods for tabular regression.,Minimize prediction error on housing prices.,2026-01-22 13:20:00
+7,Electricity load forecasting,completed,Sequence modeling for hourly electricity demand forecasting.,Improve one-step-ahead forecasting quality on seasonal time series.,2026-01-25 16:10:00
+8,Customer segmentation study,completed,Clustering customer profiles for marketing analysis.,Find stable customer segments with interpretable centroids.,2026-01-28 12:00:00
+9,Cityscapes semantic segmentation,completed,Urban-scene semantic segmentation on road images.,Compare segmentation architectures on mIoU and Dice metrics.,2026-02-01 09:10:00
+10,Brain tumor segmentation,failed,Medical image segmentation for multimodal MRI scans.,Assess robustness of segmentation models on BraTS data.,2026-02-04 10:05:00
+11,Abstractive summarization pilot,running,Headline and summary generation for news articles.,Evaluate compact sequence-to-sequence models for summarization.,2026-02-08 11:40:00
+12,Neural machine translation baseline,planned,English-German translation with text-to-text transformers.,Prepare a reproducible translation baseline on WMT14.,2026-02-11 15:30:00
+13,Fashion-MNIST transfer experiment,completed,Transfer of image-classification settings from MNIST to Fashion-MNIST.,Check whether the same recipe transfers to a harder grayscale dataset.,2026-02-15 09:25:00
+14,SST-2 sentiment benchmark,completed,Sentence-level sentiment classification on SST-2.,Measure compact transformer performance on short sentiment snippets.,2026-02-18 10:50:00
+15,CIFAR-100 compact model study,completed,Compact architecture comparison on 100-class image classification.,Balance accuracy and inference cost on CIFAR-100.,2026-02-20 13:35:00
+16,Topic clustering exploration,cancelled,Topic discovery in news documents without labels.,Test clustering quality for downstream exploratory analysis.,2026-02-24 14:10:00
+17,Ames housing advanced regression,completed,Advanced tabular regression experiment on Ames Housing.,Compare regularized and boosted approaches for structured features.,2026-02-27 08:55:00
+18,News headline generation prototype,planned,Prototype generation of short headlines from article bodies.,Establish a small autoregressive baseline for headline generation.,2026-03-03 12:45:00
+19,Generative news continuation,running,Continuation generation on cleaned news article corpora.,Evaluate GPT-style generation quality under constrained decoding.,2026-03-06 16:20:00
+20,Iris clustering baseline,completed,Simple clustering benchmark on a classic small dataset.,Validate clustering pipeline and reporting for small tabular data.,2026-03-10 09:05:00
