@@ -1,4 +1,5 @@
-create schema if not exists ml_lab;
+DROP SCHEMA ml_lab CASCADE;
+create schema ml_lab;
 
 create table ml_lab.experiment(
     experiment_id   serial
@@ -20,21 +21,23 @@ create table ml_lab.experiment(
 );
 
 create table ml_lab.dataset(
-    dataset_id  serial
-                primary key,
-    name        varchar(200)
-                not null,
-    version     varchar(10)
-                not null,
-    task_type   varchar(20)
-                not null
-                check(task_type in ('classification',
+    dataset_id      serial
+                    primary key,
+    name            varchar(200)
+                    not null,
+    version         varchar(10)
+                    not null,
+    task_type       varchar(20)
+                    not null
+                    check(task_type in ('classification',
                                       'regression',
                                       'clustering',
                                       'segmentation',
                                       'generation')),
-    source      text,
-    description text
+    source          text,
+    description     text,
+    size            integer,
+    feature_count   integer
 );
 
 create table ml_lab.model(
@@ -78,6 +81,14 @@ create table ml_lab.run(
                                    'completed',
                                    'failed',
                                    'cancelled')),
+    split           varchar(10)
+                    not null
+                    check (split in ('test',
+                                   'train',
+                                   'validation')),
+    cpu_hours       decimal(10,2),
+    gpu_hours       decimal(10,2),
+    peak_memory_gb  decimal(10,2),
     check (finished_at is null or finished_at >= created_at)
 );
 
@@ -96,13 +107,8 @@ create table ml_lab.run_metric(
     metric_id   integer
                 references ml_lab.metric(metric_id)
                 not null,
-    split       varchar(10)
-                not null
-                check (split in ('test',
-                                   'train',
-                                   'validation')),
     value       numeric(5, 3),
-    primary key (run_id, metric_id, split)
+    primary key (run_id, metric_id)
 );
 
 create table ml_lab.hyperparameter(
