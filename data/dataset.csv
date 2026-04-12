@@ -1,28 +1,21 @@
 dataset_id,name,version,task_type,source,description,size,feature_count
 1,CustomerChurnFeatures,v1.0,classification,internal://warehouse/churn_2025,Tabular telecom churn dataset with engineered customer features,1250000,182
-2,CardFraudTransactions,v2.1,classification,https://mlhub.example/fraud_txn,Anonymized
- payment transaction dataset for fraud detection,8500000,96
+2,CardFraudTransactions,v2.1,classification,https://mlhub.example/fraud_txn,Anonymized payment transaction dataset for fraud detection,8500000,96
 3,HousePriceSignals,2025.03,regression,kaggle://house-prices,Residential property dataset with pricing and location signals,146000,74
 4,RetailDemandForecast,v1.4,regression,internal://forecast/demand_q1,Retail store sales history for daily demand prediction,4200000,58
-5,NewsTopicCorpus,v3.0,classification,https://datasets.example/news_topics,Multilingual
- news article corpus for topic classification,980000,1200
+5,NewsTopicCorpus,v3.0,classification,https://datasets.example/news_topics,Multilingual news article corpus for topic classification,980000,1200
 6,SatelliteLandCover,v2.0,segmentation,gs://geo-bucket/landcover,Satellite image tiles with pixel masks for land cover segmentation,620000,4096
 7,MedicalLesionMasks,v1.2,segmentation,internal://med/lesion_masks,Clinical image dataset with lesion masks for segmentation,148000,2048
 8,ClickstreamSessions,v1.1,clustering,internal://analytics/clickstream,Session level web analytics dataset for customer behavior clustering,3100000,64
-9,SensorAnomalyWindows,v2.3,classification,https://datasets.example/sensor_anomaly,Industrial
- sensor window dataset for anomaly classification,2750000,48
-10,ProductReviewPairs,v1.0,generation,https://datasets.example/review_pairs,Paired
- product reviews and target summaries for text generation,540000,768
+9,SensorAnomalyWindows,v2.3,classification,https://datasets.example/sensor_anomaly,Industrial sensor window dataset for anomaly classification,2750000,48
+10,ProductReviewPairs,v1.0,generation,https://datasets.example/review_pairs,Paired product reviews and target summaries for text generation,540000,768
 11,AdConversionLogs,2025.01,classification,internal://ads/conversion_logs,Advertising impression logs for conversion prediction,9100000,134
-12,EnergyLoadSeries,v2.2,regression,https://energy.example/load_series,Smart
- meter time series for regional load forecasting,1850000,92
+12,EnergyLoadSeries,v2.2,regression,https://energy.example/load_series,Smart meter time series for regional load forecasting,1850000,92
 13,OCRPageTokens,v1.3,generation,internal://ocr/page_tokens,Document OCR tokens paired with cleaned output text,760000,1024
 14,TrafficObjectMasks,v2.4,segmentation,gs://vision-data/traffic_masks,Urban traffic frames with dense object segmentation masks,430000,3072
 15,UserBehaviorEmbeddings,v1.0,clustering,internal://embeddings/user_behavior,User embedding snapshots for behavioral clustering and cohort discovery,2250000,256
-16,SupportTicketRouting,v2.0,classification,https://datasets.example/ticket_routing,Support
- ticket dataset for intent and queue prediction,680000,512
+16,SupportTicketRouting,v2.0,classification,https://datasets.example/ticket_routing,Support ticket dataset for intent and queue prediction,680000,512
 17,SpeechIntentUtterances,v3.1,classification,internal://speech/intent_utterances,Short utterance dataset for voice intent classification,1240000,320
 18,ManufacturingDefectImages,v1.5,classification,gs://factory-data/defect_images,Factory inspection image dataset for defect classification,395000,1536
-19,CodeSummaryPairs,v2.0,generation,https://datasets.example/code_summary,Code
- snippet and summary pairs for code text generation,890000,896
+19,CodeSummaryPairs,v2.0,generation,https://datasets.example/code_summary,Code snippet and summary pairs for code text generation,890000,896
 20,MarketBasketTrips,v1.2,clustering,internal://retail/basket_trips,Basket level retail transactions for unsupervised shopping pattern discovery,5100000,140
