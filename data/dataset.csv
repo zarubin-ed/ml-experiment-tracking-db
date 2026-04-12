@@ -1,21 +1,28 @@
-dataset_id,name,version,task_type,source,description
-1,MNIST,1.0,classification,https://yann.lecun.com/exdb/mnist/,Handwritten digit images with 10 classes.
-2,Fashion-MNIST,1.0,classification,https://github.com/zalandoresearch/fashion-mnist,Grayscale clothing item images with 10 classes.
-3,CIFAR-10,1.0,classification,https://www.cs.toronto.edu/~kriz/cifar.html,Natural images across 10 object classes.
-4,CIFAR-100,1.0,classification,https://www.cs.toronto.edu/~kriz/cifar.html,Natural images across 100 fine-grained classes.
-5,ImageNet-1K,2012,classification,https://www.image-net.org/,Large-scale image classification benchmark with 1000 classes.
-6,IMDB Reviews,1.0,classification,https://ai.stanford.edu/~amaas/data/sentiment/,Movie reviews labeled for binary sentiment.
-7,AG News,1.0,classification,https://huggingface.co/datasets/ag_news,News titles and descriptions labeled by topic.
-8,SST-2,1.0,classification,https://gluebenchmark.com/tasks,Sentence-level sentiment dataset from GLUE.
-9,California Housing,1.0,regression,https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html,Tabular dataset for median house value prediction.
-10,Ames Housing,1.0,regression,https://www.openml.org/d/42165,Detailed residential home sale records for price prediction.
-11,UCI Energy Efficiency,1.0,regression,https://archive.ics.uci.edu/,Building characteristics for heating and cooling load prediction.
-12,M4 Hourly,1.0,regression,https://www.mcompetitions.unic.ac.cy/the-dataset/,Hourly time series from the M4 forecasting competition.
-13,Iris,1.0,clustering,https://archive.ics.uci.edu/,Classic flower measurement dataset often used for clustering.
-14,Customer Personality Analysis,1.0,clustering,https://www.kaggle.com/,Customer demographics and purchase behavior for segmentation.
-15,20 Newsgroups,1.0,clustering,https://scikit-learn.org/stable/datasets/real_world.html,Collection of newsgroup posts suitable for topic clustering.
-16,Cityscapes,1.0,segmentation,https://www.cityscapes-dataset.com/,Urban street scenes with pixel-wise semantic labels.
-17,Pascal VOC 2012,1.0,segmentation,http://host.robots.ox.ac.uk/pascal/VOC/,Object segmentation benchmark with 21 semantic classes.
-18,BraTS 2021,1.0,segmentation,https://www.med.upenn.edu/cbica/brats2021/,Brain tumor MRI segmentation challenge dataset.
-19,CNN/DailyMail,3.0,generation,https://huggingface.co/datasets/cnn_dailymail,News articles paired with human-written summaries.
-20,WMT14 EN-DE,1.0,generation,https://www.statmt.org/wmt14/translation-task.html,Parallel English-German translation corpus.
+dataset_id,name,version,task_type,source,description,size,feature_count
+1,CustomerChurnFeatures,v1.0,classification,internal://warehouse/churn_2025,Tabular telecom churn dataset with engineered customer features,1250000,182
+2,CardFraudTransactions,v2.1,classification,https://mlhub.example/fraud_txn,Anonymized
+ payment transaction dataset for fraud detection,8500000,96
+3,HousePriceSignals,2025.03,regression,kaggle://house-prices,Residential property dataset with pricing and location signals,146000,74
+4,RetailDemandForecast,v1.4,regression,internal://forecast/demand_q1,Retail store sales history for daily demand prediction,4200000,58
+5,NewsTopicCorpus,v3.0,classification,https://datasets.example/news_topics,Multilingual
+ news article corpus for topic classification,980000,1200
+6,SatelliteLandCover,v2.0,segmentation,gs://geo-bucket/landcover,Satellite image tiles with pixel masks for land cover segmentation,620000,4096
+7,MedicalLesionMasks,v1.2,segmentation,internal://med/lesion_masks,Clinical image dataset with lesion masks for segmentation,148000,2048
+8,ClickstreamSessions,v1.1,clustering,internal://analytics/clickstream,Session level web analytics dataset for customer behavior clustering,3100000,64
+9,SensorAnomalyWindows,v2.3,classification,https://datasets.example/sensor_anomaly,Industrial
+ sensor window dataset for anomaly classification,2750000,48
+10,ProductReviewPairs,v1.0,generation,https://datasets.example/review_pairs,Paired
+ product reviews and target summaries for text generation,540000,768
+11,AdConversionLogs,2025.01,classification,internal://ads/conversion_logs,Advertising impression logs for conversion prediction,9100000,134
+12,EnergyLoadSeries,v2.2,regression,https://energy.example/load_series,Smart
+ meter time series for regional load forecasting,1850000,92
+13,OCRPageTokens,v1.3,generation,internal://ocr/page_tokens,Document OCR tokens paired with cleaned output text,760000,1024
+14,TrafficObjectMasks,v2.4,segmentation,gs://vision-data/traffic_masks,Urban traffic frames with dense object segmentation masks,430000,3072
+15,UserBehaviorEmbeddings,v1.0,clustering,internal://embeddings/user_behavior,User embedding snapshots for behavioral clustering and cohort discovery,2250000,256
+16,SupportTicketRouting,v2.0,classification,https://datasets.example/ticket_routing,Support
+ ticket dataset for intent and queue prediction,680000,512
+17,SpeechIntentUtterances,v3.1,classification,internal://speech/intent_utterances,Short utterance dataset for voice intent classification,1240000,320
+18,ManufacturingDefectImages,v1.5,classification,gs://factory-data/defect_images,Factory inspection image dataset for defect classification,395000,1536
+19,CodeSummaryPairs,v2.0,generation,https://datasets.example/code_summary,Code
+ snippet and summary pairs for code text generation,890000,896
+20,MarketBasketTrips,v1.2,clustering,internal://retail/basket_trips,Basket level retail transactions for unsupervised shopping pattern discovery,5100000,140
