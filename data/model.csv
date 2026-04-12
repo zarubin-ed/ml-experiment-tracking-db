@@ -1,0 +1,21 @@
+model_id,name,version,task_type,source,description
+1,LeNet-5,1.0,classification,https://ieeexplore.ieee.org/document/726791,Classic convolutional network for digit recognition.
+2,SimpleCNN,1.2,classification,internal://ml_lab/simplecnn,Lightweight convolutional baseline for small images.
+3,ResNet-18,1.0,classification,https://arxiv.org/abs/1512.03385,Residual network with 18 layers for image classification.
+4,ResNet-50,1.1,classification,https://arxiv.org/abs/1512.03385,Deeper residual network commonly used for transfer learning.
+5,EfficientNet-B0,1.0,classification,https://arxiv.org/abs/1905.11946,Compound-scaled CNN optimized for efficiency.
+6,BERT-base-uncased,1.0,classification,https://huggingface.co/bert-base-uncased,Transformer encoder fine-tuned for text classification.
+7,DistilBERT,1.1,classification,https://huggingface.co/distilbert-base-uncased,Compressed BERT model for faster inference.
+8,RoBERTa-base,1.0,classification,https://huggingface.co/roberta-base,Robustly optimized transformer encoder.
+9,Linear Regression,1.0,regression,https://scikit-learn.org/,Ordinary least squares baseline for tabular regression.
+10,XGBoost Regressor,1.7,regression,https://xgboost.ai/,Gradient boosted decision trees for regression tasks.
+11,CatBoost Regressor,1.2,regression,https://catboost.ai/,Gradient boosting with strong categorical feature handling.
+12,LSTM Forecaster,1.0,regression,internal://ml_lab/lstm_forecaster,Sequence model for univariate and multivariate forecasting.
+13,KMeans,1.0,clustering,https://scikit-learn.org/,Centroid-based clustering algorithm.
+14,MiniBatchKMeans,1.1,clustering,https://scikit-learn.org/,Scalable KMeans variant for larger datasets.
+15,BERTopic,0.16,clustering,https://maartengr.github.io/BERTopic/,Topic modeling pipeline based on embeddings and clustering.
+16,U-Net,1.0,segmentation,https://arxiv.org/abs/1505.04597,Encoder-decoder network for semantic and medical segmentation.
+17,DeepLabV3+,1.0,segmentation,https://arxiv.org/abs/1802.02611,Atrous convolution based segmentation architecture.
+18,nnU-Net,2.0,segmentation,https://github.com/MIC-DKFZ/nnUNet,Self-configuring framework for biomedical image segmentation.
+19,T5-small,1.0,generation,https://huggingface.co/t5-small,Text-to-text transformer for summarization and translation.
+20,GPT-2 small,1.0,generation,https://huggingface.co/gpt2,Autoregressive transformer baseline for text generation.
