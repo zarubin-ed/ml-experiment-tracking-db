@@ -1,21 +1,21 @@
-dataset_id,name,version,task_type,source,description
-1,MNIST,1.0,classification,https://yann.lecun.com/exdb/mnist/,Handwritten digit images with 10 classes.
-2,Fashion-MNIST,1.0,classification,https://github.com/zalandoresearch/fashion-mnist,Grayscale clothing item images with 10 classes.
-3,CIFAR-10,1.0,classification,https://www.cs.toronto.edu/~kriz/cifar.html,Natural images across 10 object classes.
-4,CIFAR-100,1.0,classification,https://www.cs.toronto.edu/~kriz/cifar.html,Natural images across 100 fine-grained classes.
-5,ImageNet-1K,2012,classification,https://www.image-net.org/,Large-scale image classification benchmark with 1000 classes.
-6,IMDB Reviews,1.0,classification,https://ai.stanford.edu/~amaas/data/sentiment/,Movie reviews labeled for binary sentiment.
-7,AG News,1.0,classification,https://huggingface.co/datasets/ag_news,News titles and descriptions labeled by topic.
-8,SST-2,1.0,classification,https://gluebenchmark.com/tasks,Sentence-level sentiment dataset from GLUE.
-9,California Housing,1.0,regression,https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_california_housing.html,Tabular dataset for median house value prediction.
-10,Ames Housing,1.0,regression,https://www.openml.org/d/42165,Detailed residential home sale records for price prediction.
-11,UCI Energy Efficiency,1.0,regression,https://archive.ics.uci.edu/,Building characteristics for heating and cooling load prediction.
-12,M4 Hourly,1.0,regression,https://www.mcompetitions.unic.ac.cy/the-dataset/,Hourly time series from the M4 forecasting competition.
-13,Iris,1.0,clustering,https://archive.ics.uci.edu/,Classic flower measurement dataset often used for clustering.
-14,Customer Personality Analysis,1.0,clustering,https://www.kaggle.com/,Customer demographics and purchase behavior for segmentation.
-15,20 Newsgroups,1.0,clustering,https://scikit-learn.org/stable/datasets/real_world.html,Collection of newsgroup posts suitable for topic clustering.
-16,Cityscapes,1.0,segmentation,https://www.cityscapes-dataset.com/,Urban street scenes with pixel-wise semantic labels.
-17,Pascal VOC 2012,1.0,segmentation,http://host.robots.ox.ac.uk/pascal/VOC/,Object segmentation benchmark with 21 semantic classes.
-18,BraTS 2021,1.0,segmentation,https://www.med.upenn.edu/cbica/brats2021/,Brain tumor MRI segmentation challenge dataset.
-19,CNN/DailyMail,3.0,generation,https://huggingface.co/datasets/cnn_dailymail,News articles paired with human-written summaries.
-20,WMT14 EN-DE,1.0,generation,https://www.statmt.org/wmt14/translation-task.html,Parallel English-German translation corpus.
+dataset_id,name,version,task_type,source,description,size,feature_count
+1,Telecom Churn Features,v1.2,classification,internal://fs/churn_gold,Telecom customer table with usage and contract features,1284000,182
+2,Card Fraud Transactions,v2.3,classification,s3://risk/fraud_txn,Anonymized payment stream for fraud detection,8421000,96
+3,News Topic Corpus,v3.1,classification,hf://corp/news_topic,Multilingual article corpus for topic labeling,965000,1200
+4,Claims Risk Profiles,v1.5,classification,internal://claims/risk_profiles,Insurance claim records with engineered fraud signals,416000,143
+5,House Price Signals,2025.3,regression,kaggle://house_price_signals,Property attributes with neighborhood and pricing factors,146000,74
+6,Retail Demand Daily,v1.8,regression,internal://retail/demand_daily,Daily store item demand history with calendar effects,4280000,58
+7,Grid Load History,v2.0,regression,gs://energy/load_history,Hourly grid load and weather aligned features,731000,66
+8,Ad Auction Events,v1.1,regression,internal://ads/auction_events,Auction level bidding events with user context signals,9530000,49
+9,Customer Session Embeddings,v2.4,clustering,internal://segments/session_embed,Session embeddings built from web navigation traces,1180000,128
+10,IoT Sensor Windows,v1.0,clustering,s3://iot/sensor_windows,Windowed sensor representations for anomaly grouping,2760000,64
+11,Retail Basket Vectors,v3.0,clustering,internal://retail/basket_vec,Basket level vectors built from co purchase history,880000,256
+12,Mobile App Journey Embeddings,v1.3,clustering,gs://app/journey_embed,User journey embeddings from app navigation sequences,1540000,192
+13,Road Scene Masks,v2.2,segmentation,gs://vision/road_masks,Urban street scenes with dense semantic masks,620000,4096
+14,Dermoscopy Lesion Masks,v1.7,segmentation,s3://medical/lesion_masks,Curated dermoscopy images with expert masks,214000,2048
+15,Crop Parcel Tiles,v2.0,segmentation,gs://agri/parcel_tiles,Satellite tiles with parcel boundary annotations,488000,3072
+16,Document Layout Blocks,v1.4,segmentation,internal://docs/layout_blocks,Scanned pages with block level segmentation labels,192000,1536
+17,Support Dialogue Pairs,v3.2,generation,internal://nlp/support_pairs,Agent customer pairs for response generation,1380000,512
+18,Meeting Summary Corpus,v2.1,generation,gs://nlp/meeting_summary,Meeting transcripts aligned with concise summaries,364000,768
+19,Product Catalog Prompts,v1.0,generation,internal://copy/catalog_prompts,Product attributes paired with approved marketing copy,527000,384
+20,Code Review Comments,v1.6,generation,hf://internal/code_comments,Code diffs aligned with human review comments,291000,640
