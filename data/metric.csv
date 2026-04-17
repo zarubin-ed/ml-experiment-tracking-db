@@ -1,21 +1,21 @@
 metric_id,name,description
-1,accuracy,Share of correct predictions among all predictions.
-2,precision,Positive predictive value.
-3,recall,True positive rate.
-4,f1_score,Harmonic mean of precision and recall.
-5,auc_roc,Area under the ROC curve.
-6,log_loss,Cross-entropy style classification loss.
-7,cross_entropy,Average negative log-likelihood for predicted classes.
-8,top_5_accuracy,Whether the true class is among top five predictions.
-9,mse,Mean squared error.
-10,rmse,Root mean squared error.
-11,mae,Mean absolute error.
-12,mape,Mean absolute percentage error.
-13,r2_score,Coefficient of determination.
-14,silhouette_score,Cluster separation quality score.
-15,davies_bouldin,Cluster compactness and separation index.
-16,iou,Intersection over union for segmentation masks.
-17,dice_coefficient,Dice score for segmentation masks.
-18,bleu,N-gram overlap score for generated text.
-19,rouge_l,Longest common subsequence overlap score.
-20,perplexity,Exponentiated token-level negative log-likelihood.
+1,accuracy,Overall fraction of correct predictions
+2,precision,Positive predictive value across target labels
+3,recall,Fraction of positives captured by the model
+4,f1_score,Harmonic mean of precision and recall
+5,roc_auc,Area under the receiver operating characteristic curve
+6,log_loss,Cross entropy loss on probabilistic outputs
+7,rmse,Root mean squared error on target values
+8,mae,Mean absolute error on target values
+9,mse,Mean squared error on target values
+10,r2,Explained variance ratio
+11,mape,Mean absolute percentage error
+12,silhouette_score,Separation between assigned clusters
+13,davies_bouldin,Lower is better cluster similarity ratio
+14,calinski_harabasz,Variance ratio criterion for cluster quality
+15,iou,Intersection over union for segmentation masks
+16,dice_score,Dice overlap between predicted and reference masks
+17,pixel_accuracy,Per pixel classification accuracy
+18,bleu,N gram overlap score for generated text
+19,rouge,Recall oriented overlap score for generated text
+20,perplexity,Sequence model uncertainty on validation text

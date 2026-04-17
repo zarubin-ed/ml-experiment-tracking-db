@@ -1,21 +1,21 @@
 model_id,name,version,task_type,source,description
-1,LeNet-5,1.0,classification,https://ieeexplore.ieee.org/document/726791,Classic convolutional network for digit recognition.
-2,SimpleCNN,1.2,classification,internal://ml_lab/simplecnn,Lightweight convolutional baseline for small images.
-3,ResNet-18,1.0,classification,https://arxiv.org/abs/1512.03385,Residual network with 18 layers for image classification.
-4,ResNet-50,1.1,classification,https://arxiv.org/abs/1512.03385,Deeper residual network commonly used for transfer learning.
-5,EfficientNet-B0,1.0,classification,https://arxiv.org/abs/1905.11946,Compound-scaled CNN optimized for efficiency.
-6,BERT-base-uncased,1.0,classification,https://huggingface.co/bert-base-uncased,Transformer encoder fine-tuned for text classification.
-7,DistilBERT,1.1,classification,https://huggingface.co/distilbert-base-uncased,Compressed BERT model for faster inference.
-8,RoBERTa-base,1.0,classification,https://huggingface.co/roberta-base,Robustly optimized transformer encoder.
-9,Linear Regression,1.0,regression,https://scikit-learn.org/,Ordinary least squares baseline for tabular regression.
-10,XGBoost Regressor,1.7,regression,https://xgboost.ai/,Gradient boosted decision trees for regression tasks.
-11,CatBoost Regressor,1.2,regression,https://catboost.ai/,Gradient boosting with strong categorical feature handling.
-12,LSTM Forecaster,1.0,regression,internal://ml_lab/lstm_forecaster,Sequence model for univariate and multivariate forecasting.
-13,KMeans,1.0,clustering,https://scikit-learn.org/,Centroid-based clustering algorithm.
-14,MiniBatchKMeans,1.1,clustering,https://scikit-learn.org/,Scalable KMeans variant for larger datasets.
-15,BERTopic,0.16,clustering,https://maartengr.github.io/BERTopic/,Topic modeling pipeline based on embeddings and clustering.
-16,U-Net,1.0,segmentation,https://arxiv.org/abs/1505.04597,Encoder-decoder network for semantic and medical segmentation.
-17,DeepLabV3+,1.0,segmentation,https://arxiv.org/abs/1802.02611,Atrous convolution based segmentation architecture.
-18,nnU-Net,2.0,segmentation,https://github.com/MIC-DKFZ/nnUNet,Self-configuring framework for biomedical image segmentation.
-19,T5-small,1.0,generation,https://huggingface.co/t5-small,Text-to-text transformer for summarization and translation.
-20,GPT-2 small,1.0,generation,https://huggingface.co/gpt2,Autoregressive transformer baseline for text generation.
+1,Logistic Churn Ranker,v2.1,classification,sklearn://logreg,Regularized churn baseline for fast iteration
+2,XGBoost Fraud Sentinel,v3.0,classification,xgb://fraud_sentinel,Gradient boosted fraud model for tabular streams
+3,RoBERTa Topic Encoder,v1.4,classification,hf://roberta_topic,Transformer encoder for multilingual topic labeling
+4,TabNet Claims Router,v2.2,classification,pytorch://tabnet_claims,Tabular network for insurance claim triage
+5,LightGBM Price Regressor,v4.1,regression,lgbm://price_regressor,Boosted trees for property value prediction
+6,Temporal Fusion Demand,v2.0,regression,pytorch://tft_demand,Sequence model for multi horizon demand forecasting
+7,CatBoost Load Forecaster,v3.3,regression,cat://load_forecaster,Categorical boosting model for grid load prediction
+8,Bid Value MLP,v1.1,regression,pytorch://bid_value_mlp,Compact dense regressor for ad bidding signals
+9,KMeans Segmenter,v2.5,clustering,sklearn://kmeans_segmenter,Centroid based segmentation baseline
+10,HDBSCAN Session Grouper,v1.2,clustering,python://hdbscan_session,Density based clustering for session embeddings
+11,Spectral Sensor Partitioner,v3.0,clustering,sklearn://spectral_sensor,Graph based clustering for sensor windows
+12,DeepCluster Basket Encoder,v1.0,clustering,pytorch://deepcluster_basket,Representation learning model for retail basket groups
+13,UNet Road Segmenter,v3.1,segmentation,pytorch://unet_road,UNet style segmentation model for street scenes
+14,DeepLabV3 Lesion Masker,v2.4,segmentation,pytorch://deeplab_lesion,Dilated convolution segmenter for lesion masks
+15,SegFormer Parcel Mapper,v1.3,segmentation,hf://segformer_parcel,Transformer segmenter for agricultural parcels
+16,Mask2Former Layout Parser,v1.0,segmentation,hf://mask2former_layout,Unified segmentation model for document blocks
+17,T5 Support Reply,v2.2,generation,hf://t5_support_reply,Instruction tuned T5 model for support responses
+18,Llama Summary Adapter,v1.1,generation,hf://llama_summary_adapter,Adapter tuned llama variant for meeting summaries
+19,GPT Neo Copywriter,v3.0,generation,hf://gptneo_copywriter,Autoregressive generator for product copy
+20,CodeT5 Commenter,v2.0,generation,hf://codet5_commenter,Code aware text generator for review comments

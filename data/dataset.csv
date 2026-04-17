@@ -1,21 +1,21 @@
 dataset_id,name,version,task_type,source,description,size,feature_count
-1,CustomerChurnFeatures,v1.0,classification,internal://warehouse/churn_2025,Tabular telecom churn dataset with engineered customer features,1250000,182
-2,CardFraudTransactions,v2.1,classification,https://mlhub.example/fraud_txn,Anonymized payment transaction dataset for fraud detection,8500000,96
-3,HousePriceSignals,2025.03,regression,kaggle://house-prices,Residential property dataset with pricing and location signals,146000,74
-4,RetailDemandForecast,v1.4,regression,internal://forecast/demand_q1,Retail store sales history for daily demand prediction,4200000,58
-5,NewsTopicCorpus,v3.0,classification,https://datasets.example/news_topics,Multilingual news article corpus for topic classification,980000,1200
-6,SatelliteLandCover,v2.0,segmentation,gs://geo-bucket/landcover,Satellite image tiles with pixel masks for land cover segmentation,620000,4096
-7,MedicalLesionMasks,v1.2,segmentation,internal://med/lesion_masks,Clinical image dataset with lesion masks for segmentation,148000,2048
-8,ClickstreamSessions,v1.1,clustering,internal://analytics/clickstream,Session level web analytics dataset for customer behavior clustering,3100000,64
-9,SensorAnomalyWindows,v2.3,classification,https://datasets.example/sensor_anomaly,Industrial sensor window dataset for anomaly classification,2750000,48
-10,ProductReviewPairs,v1.0,generation,https://datasets.example/review_pairs,Paired product reviews and target summaries for text generation,540000,768
-11,AdConversionLogs,2025.01,classification,internal://ads/conversion_logs,Advertising impression logs for conversion prediction,9100000,134
-12,EnergyLoadSeries,v2.2,regression,https://energy.example/load_series,Smart meter time series for regional load forecasting,1850000,92
-13,OCRPageTokens,v1.3,generation,internal://ocr/page_tokens,Document OCR tokens paired with cleaned output text,760000,1024
-14,TrafficObjectMasks,v2.4,segmentation,gs://vision-data/traffic_masks,Urban traffic frames with dense object segmentation masks,430000,3072
-15,UserBehaviorEmbeddings,v1.0,clustering,internal://embeddings/user_behavior,User embedding snapshots for behavioral clustering and cohort discovery,2250000,256
-16,SupportTicketRouting,v2.0,classification,https://datasets.example/ticket_routing,Support ticket dataset for intent and queue prediction,680000,512
-17,SpeechIntentUtterances,v3.1,classification,internal://speech/intent_utterances,Short utterance dataset for voice intent classification,1240000,320
-18,ManufacturingDefectImages,v1.5,classification,gs://factory-data/defect_images,Factory inspection image dataset for defect classification,395000,1536
-19,CodeSummaryPairs,v2.0,generation,https://datasets.example/code_summary,Code snippet and summary pairs for code text generation,890000,896
-20,MarketBasketTrips,v1.2,clustering,internal://retail/basket_trips,Basket level retail transactions for unsupervised shopping pattern discovery,5100000,140
+1,Telecom Churn Features,v1.2,classification,internal://fs/churn_gold,Telecom customer table with usage and contract features,1284000,182
+2,Card Fraud Transactions,v2.3,classification,s3://risk/fraud_txn,Anonymized payment stream for fraud detection,8421000,96
+3,News Topic Corpus,v3.1,classification,hf://corp/news_topic,Multilingual article corpus for topic labeling,965000,1200
+4,Claims Risk Profiles,v1.5,classification,internal://claims/risk_profiles,Insurance claim records with engineered fraud signals,416000,143
+5,House Price Signals,2025.3,regression,kaggle://house_price_signals,Property attributes with neighborhood and pricing factors,146000,74
+6,Retail Demand Daily,v1.8,regression,internal://retail/demand_daily,Daily store item demand history with calendar effects,4280000,58
+7,Grid Load History,v2.0,regression,gs://energy/load_history,Hourly grid load and weather aligned features,731000,66
+8,Ad Auction Events,v1.1,regression,internal://ads/auction_events,Auction level bidding events with user context signals,9530000,49
+9,Customer Session Embeddings,v2.4,clustering,internal://segments/session_embed,Session embeddings built from web navigation traces,1180000,128
+10,IoT Sensor Windows,v1.0,clustering,s3://iot/sensor_windows,Windowed sensor representations for anomaly grouping,2760000,64
+11,Retail Basket Vectors,v3.0,clustering,internal://retail/basket_vec,Basket level vectors built from co purchase history,880000,256
+12,Mobile App Journey Embeddings,v1.3,clustering,gs://app/journey_embed,User journey embeddings from app navigation sequences,1540000,192
+13,Road Scene Masks,v2.2,segmentation,gs://vision/road_masks,Urban street scenes with dense semantic masks,620000,4096
+14,Dermoscopy Lesion Masks,v1.7,segmentation,s3://medical/lesion_masks,Curated dermoscopy images with expert masks,214000,2048
+15,Crop Parcel Tiles,v2.0,segmentation,gs://agri/parcel_tiles,Satellite tiles with parcel boundary annotations,488000,3072
+16,Document Layout Blocks,v1.4,segmentation,internal://docs/layout_blocks,Scanned pages with block level segmentation labels,192000,1536
+17,Support Dialogue Pairs,v3.2,generation,internal://nlp/support_pairs,Agent customer pairs for response generation,1380000,512
+18,Meeting Summary Corpus,v2.1,generation,gs://nlp/meeting_summary,Meeting transcripts aligned with concise summaries,364000,768
+19,Product Catalog Prompts,v1.0,generation,internal://copy/catalog_prompts,Product attributes paired with approved marketing copy,527000,384
+20,Code Review Comments,v1.6,generation,hf://internal/code_comments,Code diffs aligned with human review comments,291000,640

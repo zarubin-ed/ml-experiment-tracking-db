@@ -1,21 +1,21 @@
 hyperparameter_id,name,description
-1,learning_rate,Optimizer step size.
-2,batch_size,Number of samples processed in one update.
-3,epochs,Number of full passes over the training data.
-4,optimizer,Optimization algorithm.
-5,dropout,Dropout probability.
-6,weight_decay,L2 regularization coefficient.
-7,scheduler,Learning rate scheduling strategy.
-8,random_seed,Seed used for reproducibility.
-9,max_depth,Maximum tree depth.
-10,n_estimators,Number of trees or boosting rounds.
-11,hidden_size,Hidden representation size.
-12,num_layers,Number of stacked layers.
-13,embedding_dim,Embedding vector dimensionality.
-14,max_seq_length,Maximum tokenized sequence length.
-15,beam_size,Beam width for decoding.
-16,num_clusters,Requested number of clusters.
-17,image_size,Input image resolution.
-18,early_stopping_patience,Patience before early stopping.
-19,augmentation_policy,Data augmentation recipe.
-20,warmup_ratio,Fraction of steps used for warmup.
+1,learning_rate,Optimizer step size
+2,batch_size,Number of samples per batch
+3,epochs,Training epochs
+4,optimizer,Optimization algorithm
+5,dropout,Dropout rate used in training
+6,weight_decay,L2 style regularization strength
+7,max_depth,Maximum tree depth
+8,hidden_dim,Hidden representation width
+9,scheduler,Learning rate schedule
+10,warmup_steps,Warmup step count
+11,num_layers,Number of model layers
+12,embedding_dim,Embedding dimensionality
+13,window_size,Rolling or context window size
+14,min_samples,Minimum neighborhood size
+15,n_clusters,Requested number of clusters
+16,beam_size,Beam search width
+17,temperature,Sampling temperature
+18,top_k,Top k sampling cutoff
+19,top_p,Nucleus sampling threshold
+20,label_smoothing,Softening factor for target labels

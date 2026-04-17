@@ -1,21 +1,21 @@
 experiment_id,name,status,description,goal,created_at
-1,MNIST baseline comparison,completed,Baseline comparison of compact image classifiers on handwritten digit recognition.,Measure the effect of architecture choice on MNIST accuracy and training stability.,2026-01-05 09:00:00
-2,CIFAR-10 augmentation sweep,completed,Study of augmentation policies for medium-size image classification models.,Evaluate whether stronger augmentation improves generalization on CIFAR-10.,2026-01-08 10:30:00
-3,ImageNet fine-tuning,running,Fine-tuning a pretrained convolutional backbone on ImageNet-1K.,Reach higher top-1 accuracy while keeping training cost acceptable.,2026-01-12 11:15:00
-4,IMDB sentiment analysis,planned,Binary sentiment classification for long-form movie reviews.,Compare transformer baselines for text sentiment classification.,2026-01-14 14:00:00
-5,AG News topic classification,completed,News article topic classification across four categories.,Benchmark transformer encoders on short news texts.,2026-01-18 09:45:00
-6,House price regression benchmark,failed,Comparison of linear and gradient boosting methods for tabular regression.,Minimize prediction error on housing prices.,2026-01-22 13:20:00
-7,Electricity load forecasting,completed,Sequence modeling for hourly electricity demand forecasting.,Improve one-step-ahead forecasting quality on seasonal time series.,2026-01-25 16:10:00
-8,Customer segmentation study,completed,Clustering customer profiles for marketing analysis.,Find stable customer segments with interpretable centroids.,2026-01-28 12:00:00
-9,Cityscapes semantic segmentation,completed,Urban-scene semantic segmentation on road images.,Compare segmentation architectures on mIoU and Dice metrics.,2026-02-01 09:10:00
-10,Brain tumor segmentation,failed,Medical image segmentation for multimodal MRI scans.,Assess robustness of segmentation models on BraTS data.,2026-02-04 10:05:00
-11,Abstractive summarization pilot,running,Headline and summary generation for news articles.,Evaluate compact sequence-to-sequence models for summarization.,2026-02-08 11:40:00
-12,Neural machine translation baseline,planned,English-German translation with text-to-text transformers.,Prepare a reproducible translation baseline on WMT14.,2026-02-11 15:30:00
-13,Fashion-MNIST transfer experiment,completed,Transfer of image-classification settings from MNIST to Fashion-MNIST.,Check whether the same recipe transfers to a harder grayscale dataset.,2026-02-15 09:25:00
-14,SST-2 sentiment benchmark,completed,Sentence-level sentiment classification on SST-2.,Measure compact transformer performance on short sentiment snippets.,2026-02-18 10:50:00
-15,CIFAR-100 compact model study,completed,Compact architecture comparison on 100-class image classification.,Balance accuracy and inference cost on CIFAR-100.,2026-02-20 13:35:00
-16,Topic clustering exploration,cancelled,Topic discovery in news documents without labels.,Test clustering quality for downstream exploratory analysis.,2026-02-24 14:10:00
-17,Ames housing advanced regression,completed,Advanced tabular regression experiment on Ames Housing.,Compare regularized and boosted approaches for structured features.,2026-02-27 08:55:00
-18,News headline generation prototype,planned,Prototype generation of short headlines from article bodies.,Establish a small autoregressive baseline for headline generation.,2026-03-03 12:45:00
-19,Generative news continuation,running,Continuation generation on cleaned news article corpora.,Evaluate GPT-style generation quality under constrained decoding.,2026-03-06 16:20:00
-20,Iris clustering baseline,completed,Simple clustering benchmark on a classic small dataset.,Validate clustering pipeline and reporting for small tabular data.,2026-03-10 09:05:00
+1,Customer churn baseline refresh,completed,Rebuild baseline churn models after warehouse feature updates,Establish a stable baseline for churn prediction,2025-01-06 12:53:00
+2,Fraud threshold sweep,completed,Compare decision thresholds and calibration on fraud streams,Improve recall without collapsing precision,2025-01-20 11:15:00
+3,News encoder ablation,failed,Test encoder depth and pooling for topic classification,Measure which encoder changes matter most,2025-02-04 12:00:00
+4,Claims risk feature engineering,running,Evaluate crafted risk features and interaction terms,Lift claim triage accuracy on hard segments,2025-02-17 10:32:00
+5,House price feature store refresh,completed,Retrain price models after feature store cleanup,Reduce validation rmse on latest property feed,2025-03-03 10:59:00
+6,Demand forecasting horizon tuning,completed,Tune horizon specific demand predictors for retail stores,Improve short and medium term forecast quality,2025-03-13 11:22:00
+7,Energy load architecture comparison,cancelled,Compare gradient boosting and neural regressors for load prediction,Find a robust model for volatile seasonal peaks,2025-03-27 09:45:00
+8,Ad bidding loss study,failed,Inspect loss choices and label clipping for bid prediction,Increase r2 on low volume auction slices,2025-04-07 14:28:00
+9,Customer segments k study,completed,Study cluster count stability for customer embeddings,Find a useful operating point for segmentation,2025-04-20 11:29:00
+10,Sensor anomaly embedding comparison,running,Compare embedding spaces before downstream clustering,Increase separation between anomaly families,2025-05-06 14:55:00
+11,Session pattern distance tuning,completed,Tune distance metrics and neighborhood settings,Improve quality of behavior clusters,2025-05-17 14:17:00
+12,Retail basket clustering baseline,planned,Prepare a first unsupervised benchmark for basket vectors,Create an interpretable baseline for retail grouping,2025-06-02 10:24:00
+13,Road scene backbone comparison,completed,Compare segmentation backbones on urban street masks,Raise iou while keeping training cost acceptable,2025-06-13 12:37:00
+14,Lesion mask fine tuning,running,Fine tune lesion segmentation on curated medical images,Improve dice score on small lesions,2025-06-25 11:53:00
+15,Crop parcel augmentation study,completed,Test augmentation policy changes for parcel boundaries,Improve robustness across lighting conditions,2025-07-09 09:26:00
+16,Document layout decoder ablation,cancelled,Ablate decoder heads for page layout parsing,Reduce memory usage without harming pixel accuracy,2025-07-24 10:59:00
+17,Support reply prompt strategy,completed,Compare prompt templates for support reply generation,Increase bleu and rouge on trusted prompts,2025-08-04 11:48:00
+18,Meeting summary fine tuning,running,Fine tune summarization adapters on new meeting notes,Reduce perplexity and improve concise summaries,2025-08-17 12:16:00
+19,Product copy decoding sweep,completed,Sweep decoding settings for product description generation,Improve controllability of generated copy,2025-08-31 10:52:00
+20,Code comment generation benchmark,failed,Benchmark code comment models on internal review snippets,Measure baseline text generation quality,2025-09-10 12:27:00
