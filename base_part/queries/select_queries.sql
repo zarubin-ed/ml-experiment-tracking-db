@@ -25,11 +25,11 @@ select
     r.status,
     m.name
 from ml_lab.run r
-left join ml_lab.run_metric rm on rm.run_id = r.run_id
-left join ml_lab.metric m on rm.metric_id = m.metric_id
-left join ml_lab.dataset d on r.dataset_id = d.dataset_id
-left join ml_lab.model mod on r.model_id = mod.model_id
-left join ml_lab.experiment e on e.experiment_id = r.experiment_id
+join ml_lab.run_metric rm on rm.run_id = r.run_id
+join ml_lab.metric m on rm.metric_id = m.metric_id
+join ml_lab.dataset d on r.dataset_id = d.dataset_id
+join ml_lab.model mod on r.model_id = mod.model_id
+join ml_lab.experiment e on e.experiment_id = r.experiment_id
 where r.status = 'completed'
   and m.name = 'accuracy'
 order by accuracy desc
@@ -43,18 +43,18 @@ select
     e.name  experiment,
     avg(rm.value) avg_acc
 from ml_lab.experiment e
-left join ml_lab.run r on e.experiment_id = r.experiment_id
-left join ml_lab.run_metric rm on rm.run_id = r.run_id
-left join ml_lab.metric m on rm.metric_id = m.metric_id
+join ml_lab.run r on e.experiment_id = r.experiment_id
+join ml_lab.run_metric rm on rm.run_id = r.run_id
+join ml_lab.metric m on rm.metric_id = m.metric_id
 where r.status = 'completed' and m.name = 'accuracy'
 group by e.experiment_id
 having avg(rm.value) > (
         select
             avg(rm.value)
         from ml_lab.experiment e
-        left join ml_lab.run r on e.experiment_id = r.experiment_id
-        left join ml_lab.run_metric rm on rm.run_id = r.run_id
-        left join ml_lab.metric m on rm.metric_id = m.metric_id
+        join ml_lab.run r on e.experiment_id = r.experiment_id
+        join ml_lab.run_metric rm on rm.run_id = r.run_id
+        join ml_lab.metric m on rm.metric_id = m.metric_id
         where r.status = 'completed' and m.name = 'accuracy'
     )
 ;
@@ -128,11 +128,11 @@ select
     lag(rm.value) over (
         partition by e.experiment_id
         order by r.created_at
-    ) as previous_accuracy,
+    ) as previous_roc_auc,
     rm.value - lag(rm.value) over (
         partition by e.experiment_id
         order by r.created_at
-    ) as accuracy_diff
+    ) as roc_auc_diff
 from ml_lab.run r
 join ml_lab.run_metric rm on rm.run_id = r.run_id
 join ml_lab.metric m on rm.metric_id = m.metric_id
@@ -167,7 +167,7 @@ order by r.created_at, r.run_id
 
 select
     rh.value lr,
-    count(r.run_id) runs,
+    count(distinct r.run_id) runs,
     max(rm.value) max_recall,
     avg(rm.value) avg_recall
 from ml_lab.run r
@@ -177,48 +177,52 @@ join ml_lab.run_metric rm on rm.run_id = r.run_id
 join ml_lab.metric m on rm.metric_id = m.metric_id
 where m.name = 'recall' and h.name = 'learning_rate' and r.status = 'completed'
 group by rh.value
-having count(r.run_id) >= 2
+having count(distinct r.run_id) >= 2
 ;
 
 -- 10. Найти завершённые запуски, у которых precision выше среднего precision
 -- по соответствующему датасету, но gpu_hours ниже среднего gpu_hours по этому датасету.
 
-with dataset_stats as (
+with completed_precision_runs as (
     select
+        r.run_id,
         r.dataset_id,
-        avg(rm.value) as avg_precision,
-        avg(r.gpu_hours) as avg_gpu_hours
+        r.model_id,
+        r.experiment_id,
+        r.gpu_hours,
+        rm.value as precision
     from ml_lab.run r
     join ml_lab.run_metric rm on rm.run_id = r.run_id
     join ml_lab.metric m on m.metric_id = rm.metric_id
     where r.status = 'completed'
       and m.name = 'precision'
       and r.gpu_hours is not null
-    group by r.dataset_id
+),
+dataset_stats as (
+    select
+        dataset_id,
+        avg(precision) as avg_precision,
+        avg(gpu_hours) as avg_gpu_hours
+    from completed_precision_runs
+    group by dataset_id
 )
 select
     r.run_id,
     d.name as dataset,
     mod.name as model,
     e.name as experiment,
-    rm.value as precision,
+    r.precision,
     ds.avg_precision,
     r.gpu_hours,
     ds.avg_gpu_hours
-from ml_lab.run r
+from completed_precision_runs r
 join dataset_stats ds on ds.dataset_id = r.dataset_id
 join ml_lab.dataset d on d.dataset_id = r.dataset_id
 join ml_lab.model mod on mod.model_id = r.model_id
 join ml_lab.experiment e on e.experiment_id = r.experiment_id
-join ml_lab.run_metric rm on rm.run_id = r.run_id
-join ml_lab.metric m on m.metric_id = rm.metric_id
-where r.status = 'completed'
-  and m.name = 'precision'
-  and r.gpu_hours is not null
-  and rm.value > ds.avg_precision
+where r.precision > ds.avg_precision
   and r.gpu_hours < ds.avg_gpu_hours
-order by dataset, precision desc
-;
+order by dataset, precision desc;
 
 
 
